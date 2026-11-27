@@ -1,0 +1,7 @@
+{
+  "model": "TF-IDF + LogReg",
+  "accuracy": 0.9887640449438202,
+  "macro_f1": 0.9886875659093087,
+  "train_time_s": 0.05099678039550781,
+  "inference_time_ms_per_text": 0.022047021415796172
+}
